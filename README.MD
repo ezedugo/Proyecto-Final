@@ -38,3 +38,5 @@ https://doi.org/10.24432/C5K306. Licencia CC BY 4.0.
 ## Limitaciones a saber:
 - **No hay columnas de año** Los meses se mezclan entre 2008, 2009 y 2010, por lo que no se puede mostrar una evolución en el tiempo.
 - **Otro contexto** Coincide con la crisis financiera de 2008 y es de otro país y de otra época, por lo que es dificil trasladarlo a los métodos actuales y a la Argentina.
+## Presentación
+Las slides de la presentación están en `presentacion.pdf`.
