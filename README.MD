@@ -3,10 +3,6 @@
 ## Pregunta
 ¿Qué tipo de clientes y qué forma de contactarlos se asocian con más ventas?
 
-## Dataset
-Moro, S., Rita, P. y Cortez, P. (2014). Bank Marketing. UCI Machine Learning Repository.
-https://doi.org/10.24432/C5K306. Licencia CC BY 4.0.
-
 ## Cómo correr el notebook
 1. Instalar las librerías: `pip install pandas matplotlib seaborn ipykernel`
 2. Abrir `notebook.ipynb` y ejecutar todas las celdas.
@@ -38,5 +34,6 @@ https://doi.org/10.24432/C5K306. Licencia CC BY 4.0.
 ## Limitaciones a saber:
 - **No hay columnas de año** Los meses se mezclan entre 2008, 2009 y 2010, por lo que no se puede mostrar una evolución en el tiempo.
 - **Otro contexto** Coincide con la crisis financiera de 2008 y es de otro país y de otra época, por lo que es dificil trasladarlo a los métodos actuales y a la Argentina.
+
 ## Presentación
 Las slides de la presentación están en `presentacion.pdf`.
